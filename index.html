@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>Arsh Creative Studio | Design Portfolio</title>
+<style>
+:root{--bg:#090909;--panel:#141414;--gold:#d8b45a;--cream:#f6f0df;--muted:#aaa49a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--cream);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1080px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(9,9,9,.94);backdrop-filter:blur(10px);border-bottom:1px solid #29251c}
+.nav{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:800;letter-spacing:1.4px;font-size:15px}
+.brand span{color:var(--gold)}
+nav{display:flex;gap:17px;font-size:12px;color:var(--muted)}
+nav a:hover{color:var(--gold)}
+.hero{padding:76px 0 64px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#302511 0%,#11100d 36%,#090909 72%)}
+.kicker{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-size:11px;font-weight:bold}
+h1{font-size:clamp(38px,9vw,76px);line-height:1.02;letter-spacing:2px;margin:16px 0 10px}
+h1 span{color:var(--gold)}
+.subtitle{font-size:clamp(15px,3vw,19px);color:#e1d8c6;letter-spacing:2px}
+.intro{max-width:620px;margin:18px auto 28px;color:var(--muted);font-size:15px}
+.btn{display:inline-block;background:var(--gold);color:#15110a;padding:12px 22px;border-radius:5px;font-weight:800;font-size:13px}
+.btn.outline{background:transparent;border:1px solid var(--gold);color:var(--gold);margin-left:8px}
+section{padding:58px 0}
+.section-head{text-align:center;margin-bottom:28px}
+.section-head h2{font-size:28px;margin:6px 0;color:var(--cream)}
+.section-head p{color:var(--muted);margin:0;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid #302a1e;border-radius:12px;overflow:hidden}
+.art{height:150px;display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;font-weight:900;letter-spacing:1px}
+.art.one{background:linear-gradient(135deg,#21190c,#8e6822);font-size:24px}
+.art.two{background:radial-gradient(circle,#3a2b12,#101010 70%);font-size:20px;color:#f0d58d}
+.art.three{background:linear-gradient(135deg,#1c2730,#5c6c74);font-size:22px}
+.art.four{background:linear-gradient(135deg,#35203a,#a16d8c);font-size:21px}
+.card-body{padding:13px}
+.card-body h3{margin:0 0 4px;font-size:15px}
+.card-body p{margin:0;color:var(--muted);font-size:12px}
+.note{margin:20px auto 0;max-width:700px;text-align:center;color:var(--muted);font-size:12px}
+.services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.service{background:var(--panel);border:1px solid #302a1e;border-radius:10px;padding:18px}
+.service b{display:block;color:var(--gold);margin-bottom:5px}
+.service span{font-size:13px;color:var(--muted)}
+.about{max-width:720px;margin:auto;text-align:center;color:var(--muted)}
+.contact-box{background:linear-gradient(135deg,#21190c,#12110e);border:1px solid #5a4724;border-radius:14px;padding:28px 18px;text-align:center}
+.contact-box h2{margin:0 0 8px}
+.contact-box p{color:var(--muted);font-size:14px}
+footer{border-top:1px solid #29251c;padding:22px 0;text-align:center;color:#888;font-size:12px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(4,1fr)}.art{height:180px}.services{grid-template-columns:repeat(4,1fr)}.hero{padding:105px 0 88px}}
+@media(max-width:430px){nav{gap:9px;font-size:10px}.brand{font-size:12px}.btn{padding:11px 15px}.btn.outline{margin:8px 0 0}.grid{gap:10px}.art{height:125px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="brand">ARSH <span>CREATIVE STUDIO</span></div>
+  <nav><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="kicker">Creative ideas · Professional designs</div>
+    <h1>ARSH <span>CREATIVE</span><br>STUDIO</h1>
+    <div class="subtitle">DESIGN • EDIT • CREATE</div>
+    <p class="intro">Eye-catching thumbnails, clean logos, photo edits and social media designs. Explore the sample concepts below.</p>
+    <a class="btn" href="#work">VIEW MY WORK</a>
+    <a class="btn outline" href="#contact">CONTACT</a>
+  </div>
+</section>
+<section id="work"><div class="wrap">
+  <div class="section-head"><div class="kicker">Portfolio</div><h2>Selected Design Concepts</h2><p>Replace these sample cards with your own original designs.</p></div>
+  <div class="grid">
+    <article class="card"><div class="art one">EPIC<br>GAMING</div><div class="card-body"><h3>YouTube Thumbnail</h3><p>Bold layout · High contrast</p></div></article>
+    <article class="card"><div class="art two">AS<br>MONOGRAM</div><div class="card-body"><h3>Logo Design</h3><p>Minimal brand concept</p></div></article>
+    <article class="card"><div class="art three">PHOTO<br>EDIT</div><div class="card-body"><h3>Photo Editing</h3><p>Colour and composition concept</p></div></article>
+    <article class="card"><div class="art four">NEW<br>COLLECTION</div><div class="card-body"><h3>Instagram Post</h3><p>Social media promotion concept</p></div></article>
+  </div>
+  <p class="note">These are placeholder concepts, not client projects. Add your own finished samples before sharing this portfolio with potential clients.</p>
+</div></section>
+<section id="services"><div class="wrap">
+  <div class="section-head"><div class="kicker">What I create</div><h2>Services</h2></div>
+  <div class="services">
+    <div class="service"><b>YouTube Thumbnails</b><span>Gaming, vlog and channel thumbnails.</span></div>
+    <div class="service"><b>Logo Design</b><span>Simple, memorable logo concepts.</span></div>
+    <div class="service"><b>Photo Editing</b><span>Background, colour and creative edits.</span></div>
+    <div class="service"><b>Instagram Design</b><span>Posts and promotional graphics.</span></div>
+  </div>
+</div></section>
+<section id="about"><div class="wrap">
+  <div class="section-head"><div class="kicker">A little about the studio</div><h2>Creative work, made with care</h2></div>
+  <p class="about">Arsh Creative Studio is a growing design portfolio focused on clear, attractive digital visuals. This page is a starter template—update it with your real designs and a contact method managed safely with a parent or guardian.</p>
+</div></section>
+<section id="contact"><div class="wrap">
+  <div class="contact-box">
+    <div class="kicker">Let's connect</div><h2>Have a design idea?</h2>
+    <p>Add a parent/guardian-managed email or business contact here before publishing.</p>
+    <a class="btn" href="mailto:ADD-GUARDIAN-MANAGED-EMAIL-HERE">ADD CONTACT EMAIL</a>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Arsh Creative Studio · Design portfolio</div></footer>
+</body>
+</html>
